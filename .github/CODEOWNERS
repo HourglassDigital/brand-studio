@@ -1,0 +1,6 @@
+# Ownership record for the protected paths (code-owner review is off for this repo).
+/engine/  @annaseku
+/chart-engine/  @annaseku
+/scripts/floor-gate.sh  @annaseku
+/.github/  @annaseku
+/evals.config.json  @annaseku
